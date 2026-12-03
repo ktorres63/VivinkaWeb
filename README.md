@@ -61,12 +61,12 @@ Para añadir un idioma: crear su carpeta en `src/pages/`, añadir el locale en
 ## Encabezado
 
 - Variante `overlay` (página de inicio): fijo, transparente sobre el hero, con texto blanco y la
-  versión clara del logotipo (`public/images/vivinkaLogoLight.png`, fondo transparente) para que
+  versión clara del logotipo (`public/images/logo-vivinka-light.png`, fondo transparente) para que
   resalte sobre la fotografía.
 - Variante `solid` (páginas interiores): fijo, con fondo blanco translúcido, borde inferior y el
-  logotipo original en verde (`public/images/vivinkaLogo.png`).
+  logotipo original en verde (`public/images/logo-vivinka.png`).
 - Al desplazarse, el encabezado transparente pasa a sólido mediante la clase `is-scrolled` y el
-  logotipo cambia automáticamente al original en verde (`public/images/vivinkaLogo.png`).
+  logotipo cambia automáticamente al original en verde (`public/images/logo-vivinka.png`).
 - Incluye redes sociales (`src/components/ui/SocialLinks.astro`) y selector de idioma
   (`src/components/ui/LanguageSwitcher.astro`).
 - Botón flotante de WhatsApp (`src/components/ui/WhatsAppButton.astro`) en la esquina inferior

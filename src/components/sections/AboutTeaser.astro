@@ -1,6 +1,5 @@
 ---
 import { ArrowRight, Check } from '@lucide/astro';
-import Chakana from '../ui/Chakana.astro';
 import SectionHeading from '../ui/SectionHeading.astro';
 import { getTranslations, localePath } from '../../i18n';
 import type { Locale } from '../../i18n';
@@ -11,7 +10,7 @@ const copy = t.home.about;
 ---
 
 <section class="section">
-  <div class="container-page grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
+  <div class="container-page grid gap-12 lg:grid-cols-[0.88fr_1.12fr] lg:items-center lg:gap-16">
     <div>
       <SectionHeading eyebrow={copy.eyebrow} title={copy.title} description={copy.description} />
 
@@ -19,7 +18,7 @@ const copy = t.home.about;
 
       <ul class="mt-8 space-y-4">
         {
-          copy.highlights.map((item) => (
+          copy.highlights.map((item: { title: string; text: string }) => (
             <li class="flex gap-3">
               <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-primary-soft text-primary">
                 <Check class="size-3.5" aria-hidden="true" stroke-width={2.5} />
@@ -40,28 +39,22 @@ const copy = t.home.about;
 
     <div class="relative">
       <div
-        class="pattern-andean absolute -left-4 -top-4 size-24 rounded-2xl text-primary opacity-15"
+        class="pattern-andean absolute -left-5 -top-5 size-28 rounded-2xl text-primary opacity-15"
         aria-hidden="true"
       ></div>
 
-      <div class="relative overflow-hidden rounded-[2.5rem] bg-primary-dark p-8 text-white sm:p-12">
-        <div class="pattern-andean absolute inset-0 text-white opacity-[0.07]" aria-hidden="true"></div>
-
-        <div class="relative">
-          <Chakana class="size-10 text-white/30" />
-          <blockquote class="mt-7 font-serif text-2xl leading-snug text-balance sm:text-3xl">
-            {copy.quote}
-          </blockquote>
-          <p class="mt-7 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-white/50">
-            {copy.quoteLabel}
-          </p>
-        </div>
-      </div>
-
       <div
-        class="absolute -bottom-5 -right-2 rounded-full bg-accent px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-lg sm:-right-4"
+        class="relative overflow-hidden rounded-[2.5rem] border border-line bg-surface shadow-[0_40px_80px_-60px_rgba(6,71,5,0.6)]"
       >
-        {copy.badge}
+        <img
+          src="/images/about.jpg"
+          alt={copy.imageAlt}
+          width="1600"
+          height="900"
+          loading="lazy"
+          decoding="async"
+          class="aspect-[4/3] w-full object-cover object-center"
+        />
       </div>
     </div>
   </div>

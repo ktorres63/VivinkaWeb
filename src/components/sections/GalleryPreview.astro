@@ -24,7 +24,7 @@ const preview = galleryItems[locale].slice(0, 4);
     </div>
 
     <div class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
-      {preview.map((item, index) => <GalleryTile item={item} index={index} />)}
+      {preview.map((item) => <GalleryTile item={item} />)}
     </div>
   </div>
 </section>

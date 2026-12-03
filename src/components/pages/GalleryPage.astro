@@ -1,7 +1,6 @@
 ---
 import ContactCTA from '../sections/ContactCTA.astro';
 import PageHero from '../sections/PageHero.astro';
-import DraftNotice from '../ui/DraftNotice.astro';
 import GalleryTile from '../ui/GalleryTile.astro';
 import { galleryItems } from '../../data/gallery';
 import { getTranslations } from '../../i18n';
@@ -23,10 +22,8 @@ const items = galleryItems[locale];
 
   <section class="section">
     <div class="container-page">
-      <DraftNotice class="mb-12">{copy.draft}</DraftNotice>
-
       <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {items.map((item, index) => <GalleryTile item={item} index={index} />)}
+        {items.map((item) => <GalleryTile item={item} />)}
       </div>
 
       <div class="mt-12 rounded-3xl border border-dashed border-line px-6 py-10 text-center">

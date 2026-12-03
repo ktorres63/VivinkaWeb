@@ -1,5 +1,4 @@
 ---
-import Logo from '../ui/Logo.astro';
 import SocialLinks from '../ui/SocialLinks.astro';
 import { getTranslations, localePath } from '../../i18n';
 import type { Locale } from '../../i18n';
@@ -23,7 +22,13 @@ const navItems = [
   <div class="container-page relative py-16 sm:py-20">
     <div class="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
       <div>
-        <Logo tone="light" />
+        <img
+          src="/images/logo-vivinka-light.png"
+          alt="Vivinka"
+          width="780"
+          height="310"
+          class="h-14 w-auto object-contain sm:h-16"
+        />
         <p class="mt-6 max-w-xs text-sm leading-relaxed text-white/70">{t.footer.description}</p>
         <SocialLinks locale={locale} class="footer-social mt-6" />
       </div>

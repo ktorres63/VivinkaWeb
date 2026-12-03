@@ -96,8 +96,8 @@ const es = {
         },
       ],
       link: 'Conoce más sobre Vivinka',
-      quote: '«Un espacio para aprender, compartir y construir desde nuestras raíces.»',
-      quoteLabel: 'Identidad Vivinka',
+      imageAlt:
+        'Tres músicos andinos con ponchos y sombreros tradicionales tocando instrumentos de viento frente a un paisaje de montañas',
       badge: 'Cultura viva',
     },
     labor: {
@@ -119,7 +119,7 @@ const es = {
       eyebrow: 'Galería',
       title: 'Miradas de lo que somos',
       description:
-        'Un espacio para las imágenes de nuestros encuentros, talleres y paisajes. Las fotografías se incorporarán cuando la asociación las comparta.',
+        'Un espacio para las imágenes de nuestros encuentros, talleres y paisajes.',
       cta: 'Ver galería',
     },
     contact: {
@@ -272,8 +272,6 @@ const es = {
       description:
         'Un espacio para las fotografías de nuestros encuentros, talleres, paisajes y expresiones culturales.',
     },
-    draft:
-      'La galería se encuentra en construcción. Las fotografías se incorporarán a medida que la asociación las comparta y autorice su publicación.',
     shareTitle: '¿Tienes fotografías de Vivinka?',
     shareText:
       'Si formas parte de la comunidad y quieres compartir imágenes de nuestros encuentros, escríbenos. Publicaremos solo las fotografías autorizadas.',
@@ -414,8 +412,8 @@ const en: UI = {
         },
       ],
       link: 'Learn more about Vivinka',
-      quote: '“A space to learn, share and build from our roots.”',
-      quoteLabel: 'Vivinka identity',
+      imageAlt:
+        'Three Andean musicians wearing traditional ponchos and hats, playing wind instruments in front of a mountain landscape',
       badge: 'Living culture',
     },
     labor: {
@@ -437,7 +435,7 @@ const en: UI = {
       eyebrow: 'Gallery',
       title: 'Glimpses of who we are',
       description:
-        'A space for the images of our gatherings, workshops and landscapes. Photos will be added once the association shares them.',
+        'A space for the images of our gatherings, workshops and landscapes.',
       cta: 'See gallery',
     },
     contact: {
@@ -590,8 +588,6 @@ const en: UI = {
       description:
         'A space for photos of our gatherings, workshops, landscapes and cultural expressions.',
     },
-    draft:
-      'The gallery is under construction. Photos will be added as the association shares them and authorises their publication.',
     shareTitle: 'Do you have photos of Vivinka?',
     shareText:
       'If you are part of the community and want to share images from our gatherings, write to us. We will only publish authorised photos.',

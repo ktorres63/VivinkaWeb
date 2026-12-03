@@ -12,6 +12,7 @@ export interface HeroSlide {
 
 export const heroSlides: Record<Locale, HeroSlide[]> = {
   es: [
+  
     {
       image: '/images/hero/slide-1.jpg',
       alt: 'Cordillera de los Andes y ciudadela inca entre nubes',
@@ -21,14 +22,14 @@ export const heroSlides: Record<Locale, HeroSlide[]> = {
       cta: 'Conócenos',
       href: '/nosotros',
     },
-    {
-      image: '/images/hero/slide-2.jpg',
-      alt: 'Valle andino verde rodeado de montañas y campos comunitarios',
-      kicker: 'Aprendizaje y saberes compartidos',
-      titleLead: 'Encuentro e identidad',
-      title: 'Nuestra labor',
-      cta: 'Explorar',
-      href: '/labor',
+      {
+      image: '/images/hero/slide-4.jpeg',
+      alt: 'Dos personas con vestimenta andina tradicional compartiendo una comida típica en una mesa con mantel andino',
+      kicker: 'Compartir es parte de nuestra cultura',
+      titleLead: 'La mesa también',
+      title: 'Nos reúne',
+      cta: 'Conócenos',
+      href: '/nosotros',
     },
     {
       image: '/images/hero/slide-3.jpg',
@@ -41,6 +42,7 @@ export const heroSlides: Record<Locale, HeroSlide[]> = {
     },
   ],
   en: [
+   
     {
       image: '/images/hero/slide-1.jpg',
       alt: 'The Andean mountain range and an Inca citadel among the clouds',
@@ -50,14 +52,14 @@ export const heroSlides: Record<Locale, HeroSlide[]> = {
       cta: 'About us',
       href: '/nosotros',
     },
-    {
-      image: '/images/hero/slide-2.jpg',
-      alt: 'Green Andean valley surrounded by mountains and community fields',
-      kicker: 'Learning and shared knowledge',
-      titleLead: 'Meeting and identity',
-      title: 'Our work',
-      cta: 'Explore',
-      href: '/labor',
+     {
+      image: '/images/hero/slide-4.jpeg',
+      alt: 'Two people in traditional Andean clothing sharing a typical meal at a table with an Andean tablecloth',
+      kicker: 'Sharing is part of our culture',
+      titleLead: 'Food and memory',
+      title: 'Bring us together',
+      cta: 'About us',
+      href: '/nosotros',
     },
     {
       image: '/images/hero/slide-3.jpg',
